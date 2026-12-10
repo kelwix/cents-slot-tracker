@@ -1,7 +1,7 @@
 {
   "POLITECNICO DI MILANO|MILANO|17/12/2026|CENT@HOME": {
-    "available": false,
-    "seats": null
+    "available": true,
+    "seats": 22
   },
   "POLITECNICO DI MILANO|MILANO|26/11/2026|CENT@HOME": {
     "available": false,
