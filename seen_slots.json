@@ -1,7 +1,7 @@
 {
   "POLITECNICO DI MILANO|MILANO|17/12/2026|CENT@HOME": {
     "available": false,
-    "seats": null
+    "seats": 0
   },
   "POLITECNICO DI MILANO|MILANO|26/11/2026|CENT@HOME": {
     "available": false,
@@ -13,7 +13,7 @@
   },
   "SAPIENZA UNIVERSITÀ DI ROMA|ROMA|17/12/2026|CENT@HOME": {
     "available": false,
-    "seats": null
+    "seats": 0
   },
   "SAPIENZA UNIVERSITÀ DI ROMA|ROMA|26/11/2026|CENT@HOME": {
     "available": false,
@@ -21,7 +21,7 @@
   },
   "UNIVERSITÀ CA' FOSCARI VENEZIA|VENEZIA|17/12/2026|CENT@HOME": {
     "available": false,
-    "seats": null
+    "seats": 0
   },
   "UNIVERSITÀ CA' FOSCARI VENEZIA|VENEZIA|26/11/2026|CENT@HOME": {
     "available": false,
@@ -29,7 +29,7 @@
   },
   "UNIVERSITÀ DEGLI STUDI DI PADOVA|PADOVA|17/12/2026|CENT@HOME": {
     "available": false,
-    "seats": null
+    "seats": 0
   },
   "UNIVERSITÀ DEGLI STUDI DI PADOVA|PADOVA|26/11/2026|CENT@HOME": {
     "available": false,
